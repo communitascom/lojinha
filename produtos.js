@@ -127,7 +127,17 @@ window.LOJINHA = {
       marca: "Oster",
       descricao:
         "Mini grill e sanduicheira em inox com chapas antiaderentes, uma lisa e outra ondulada. Abre 180°, então dá para usar aberta ou fechada.",
-      fotos: ["fotos/grill-oster-ogrl230-1.jpg", "fotos/grill-oster-ogrl230-2.jpg"],
+      fotos: [
+        "fotos/grill-oster-ogrl230-loja-1.jpg",
+        "fotos/grill-oster-ogrl230-loja-2.jpg",
+        "fotos/grill-oster-ogrl230-loja-3.jpg",
+        "fotos/grill-oster-ogrl230-loja-4.jpg",
+        "fotos/grill-oster-ogrl230-loja-5.jpg",
+        "fotos/grill-oster-ogrl230-loja-6.jpg",
+        "fotos/grill-oster-ogrl230-1.jpg",
+        "fotos/grill-oster-ogrl230-2.jpg",
+      ],
+      fotosDaLoja: 6, // as 6 primeiras são do site da loja; as demais são de vocês
       referencia: {
         texto: "Ver o produto novo na Casas Bahia",
         url: "https://www.casasbahia.com.br/mini-grill-eletrico-oster-ogrl230-2-em-1-com-abertura-180-inox/p/55067062",
