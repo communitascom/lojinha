@@ -179,7 +179,7 @@
             : ""
         }
       </div>
-      ${atual.fotosDaLoja ? `<p class="galeria__legenda">Fotos ilustrativas, do site da loja.</p>` : ""}
+      ${atual.fotosDaLoja && (atual.fotosDaLoja === true || indice < atual.fotosDaLoja) ? `<p class="galeria__legenda">Fotos ilustrativas, do site da loja.</p>` : ""}
       ${
         fotos.length > 1
           ? `<div class="galeria__miniaturas">${fotos

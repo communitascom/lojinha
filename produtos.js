@@ -116,28 +116,24 @@ window.LOJINHA = {
     },
 
     {
-      id: "grill-oster-2-em-1",
-      nome: "Grill elétrico multiuso Oster 2 em 1, inox",
+      id: "grill-oster-ogrl230",
+      nome: "Mini grill Oster OGRL230 2 em 1, inox",
       categoria: "cozinha",
       preco: null, // TODO: definir o preço
-      precoNovo: 224.9,
       status: "disponivel",
-      medidas: "L 29,4 × P 32,5 × A 14 cm · 127 V · 1600 W",
+      medidas: "1000 W", // TODO: confirmar a voltagem (127 V ou 220 V) na etiqueta
       condicao: "novo",
       estado: "Novo, nunca usado, na caixa original",
       marca: "Oster",
       descricao:
-        "Grill e sanduicheira em inox com chapas antiaderentes que abrem até 180°, para grelhar carnes e legumes ao mesmo tempo. Tem controle de temperatura e coletor de gordura.",
-      fotos: [
-        "fotos/grill-oster-2-em-1-1.jpg",
-        "fotos/grill-oster-2-em-1-2.jpg",
-        "fotos/grill-oster-2-em-1-3.jpg",
-        "fotos/grill-oster-2-em-1-4.jpg",
-        "fotos/grill-oster-2-em-1-5.jpg",
-      ],
-      fotosDaLoja: true, // tire esta linha quando trocar pelas fotos de vocês
-      referencia: { texto: "Ver o produto novo na Amazon", url: "https://www.amazon.com.br/dp/B0DP3H66MY" },
+        "Mini grill e sanduicheira em inox com chapas antiaderentes, uma lisa e outra ondulada. Abre 180°, então dá para usar aberta ou fechada.",
+      fotos: ["fotos/grill-oster-ogrl230-1.jpg", "fotos/grill-oster-ogrl230-2.jpg"],
+      referencia: {
+        texto: "Ver o produto novo na Casas Bahia",
+        url: "https://www.casasbahia.com.br/mini-grill-eletrico-oster-ogrl230-2-em-1-com-abertura-180-inox/p/55067062",
+      },
     },
+
 
     {
       id: "purificador-electrolux-pe15p",
@@ -146,7 +142,7 @@ window.LOJINHA = {
       preco: null, // TODO: definir o preço
       precoNovo: 484.99,
       status: "disponivel",
-      medidas: "L 18 × P 42,2 × A 36,4 cm · 2,8 kg",
+      medidas: "L 18 × P 42,2 × A 36,4 cm · 2,8 kg · bivolt (127/220 V)",
       condicao: "testado",
       estado: "Só foi ligado para testar, nunca entrou em uso",
       marca: "Electrolux",
@@ -158,8 +154,10 @@ window.LOJINHA = {
         "fotos/purificador-electrolux-pe15p-3.jpg",
         "fotos/purificador-electrolux-pe15p-4.jpg",
         "fotos/purificador-electrolux-pe15p-5.jpg",
+        "fotos/purificador-electrolux-pe15p-6.jpg",
+        "fotos/purificador-electrolux-pe15p-7.jpg",
       ],
-      fotosDaLoja: true, // tire esta linha quando trocar pelas fotos de vocês
+      fotosDaLoja: 5, // tire esta linha quando trocar pelas fotos de vocês
       referencia: { texto: "Ver o produto novo na Amazon", url: "https://www.amazon.com.br/dp/B0D6LTDPYB" },
     },
 
