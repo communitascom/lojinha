@@ -94,6 +94,7 @@ window.LOJINHA = {
       categoria: "moveis",
       preco: null, // TODO: definir o preço
       precoNovo: 167.4, // o kit com 2 custa R$ 334,80 novo
+      quantidade: 3,
       status: "disponivel",
       medidas: "L 50 × P 50 × A 82 cm · assento a 46,5 cm",
       estado: "", // TODO: descrever o estado de conservação
