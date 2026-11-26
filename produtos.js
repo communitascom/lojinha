@@ -121,7 +121,7 @@ window.LOJINHA = {
       categoria: "cozinha",
       preco: null, // TODO: definir o preço
       status: "disponivel",
-      medidas: "1000 W", // TODO: confirmar a voltagem (127 V ou 220 V) na etiqueta
+      medidas: "110 V · 1000 W",
       condicao: "novo",
       estado: "Novo, nunca usado, na caixa original",
       marca: "Oster",
