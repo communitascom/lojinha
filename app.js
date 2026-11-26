@@ -61,8 +61,8 @@
 
   const precoHtml = (p) =>
     `<p class="preco"><span class="preco__valor">${
-      temPreco(p) ? reais(p.preco) + (variasUnidades(p) ? '<small class="preco__cada"> cada</small>' : "") : "Preço a combinar"
-    }</span>${p.precoNovo ? `<span class="preco__novo">novo: ${reais(p.precoNovo)}</span>` : ""}</p>`;
+      temPreco(p) ? reais(p.preco) + (variasUnidades(p) ? `<small class="preco__cada"> o conjunto</small>` : "") : "Preço a combinar"
+    }</span>${p.precoNovo ? `<span class="preco__novo">novo: ${reais(p.precoNovo)}${variasUnidades(p) ? " cada" : ""}</span>` : ""}</p>`;
 
   /* ---------- cabeçalho e textos fixos ---------- */
 
@@ -140,7 +140,7 @@
           <div class="card__info">
             ${condicaoHtml(p)}
             <h2 class="card__nome">${esc(p.nome)}</h2>
-            <p class="card__medidas">${esc([variasUnidades(p) ? `${p.quantidade} unidades` : "", p.medidas].filter(Boolean).join(" · "))}</p>
+            <p class="card__medidas">${esc([variasUnidades(p) ? `Conjunto de ${p.quantidade}` : "", p.medidas].filter(Boolean).join(" · "))}</p>
             ${precoHtml(p)}
           </div>
         </a>`,
@@ -199,7 +199,7 @@
     const msg =
       p.status === "reservado"
         ? `Oi! O item *${p.nome}* está reservado, mas se a reserva cair eu tenho interesse.`
-        : `Oi! Tenho interesse no item *${p.nome}*${temPreco(p) ? ` (${reais(p.preco)}${variasUnidades(p) ? " cada" : ""})` : ""}.`;
+        : `Oi! Tenho interesse no item *${p.nome}*${variasUnidades(p) ? `, conjunto de ${p.quantidade}` : ""}${temPreco(p) ? ` (${reais(p.preco)})` : ""}.`;
     return `
       ${p.status === "reservado" ? `<p class="aviso-status">Este item está reservado. Se a reserva cair, avisamos quem estiver na fila.</p>` : ""}
       <a class="botao" target="_blank" rel="noopener" href="${esc(whats(link ? `${msg}\n${link}` : msg))}">
@@ -208,7 +208,7 @@
       ${
         p.status === "disponivel"
           ? `<form class="oferta" id="oferta">
-              <p class="oferta__titulo">Ou faça sua oferta${variasUnidades(p) ? " (por unidade)" : ""}</p>
+              <p class="oferta__titulo">Ou faça sua oferta${variasUnidades(p) ? ` (pelo conjunto de ${p.quantidade})` : ""}</p>
               <div class="oferta__linha">
                 <label class="oferta__campo">
                   <span>R$</span>
@@ -237,7 +237,7 @@
           ${precoHtml(p)}
           <p class="info__descricao">${esc(p.descricao)}</p>
           <dl class="ficha">
-            ${linha("Quantidade", variasUnidades(p) ? `${p.quantidade} unidades disponíveis` : "")}
+            ${linha("Quantidade", variasUnidades(p) ? `Conjunto de ${p.quantidade} unidades, vendidas juntas` : "")}
             ${linha("Medidas", p.medidas)}
             ${linha("Estado", p.estado)}
             ${linha("Marca", p.marca)}
@@ -331,7 +331,7 @@
     const valor = Number($("oferta-valor").value);
     if (!(valor > 0)) return;
     const link = linkDoProduto(atual);
-    const msg = `Oi! Ofereço ${reais(valor)}${variasUnidades(atual) ? " por unidade" : ""} pelo item *${atual.nome}*${
+    const msg = `Oi! Ofereço ${reais(valor)}${variasUnidades(atual) ? ` pelo conjunto de ${atual.quantidade}` : ""} pelo item *${atual.nome}*${
       temPreco(atual) ? ` (anunciado por ${reais(atual.preco)})` : ""
     }.`;
     window.open(whats(link ? `${msg}\n${link}` : msg), "_blank", "noopener");

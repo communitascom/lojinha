@@ -7,7 +7,7 @@ window.LOJINHA = {
   CONFIG: {
     nome: "Lojinha da Casa",
     chamada: "Coisas boas da nossa casa procurando um novo lar.",
-    whatsapp: "5511999999999", // DDI + DDD + número, só dígitos
+    whatsapp: "5519981812369", // DDI + DDD + número, só dígitos
     encerraEm: "2026-12-20", // AAAA-MM-DD — deixe "" para não mostrar prazo
     retirada: "Retirada em casa",
     envio: "Envio a combinar",
@@ -38,7 +38,8 @@ window.LOJINHA = {
                    (enquanto não tiver foto, um número mostra imagens de exemplo)
      preco       → valor em reais; null mostra "Preço a combinar"
      condicao    → opcional: "novo" | "testado" | "usado" (etiqueta colorida)
-     quantidade  → opcional: quando há mais de uma unidade igual
+     quantidade  → opcional: mais de uma unidade igual. São vendidas juntas,
+                   então o preco é o do conjunto (precoNovo segue por unidade)
      precoNovo   → opcional: quanto custa novo na loja
      referencia  → opcional: link do produto original na loja                      */
   PRODUTOS: [
